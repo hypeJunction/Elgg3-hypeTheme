@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypetheme",
-    "version": "5.0.0",
     "type": "elgg-plugin",
     "description": "Theme editor",
     "homepage": "https://github.com/hypeJunction/Elgg3-hypeTheme",
@@ -17,7 +16,7 @@
         }
     ],
     "extra": {
-        "installer-name": "hypeTheme",
+        "installer-name": "hypetheme",
         "elgg-plugin": {
             "id": "hypetheme"
         }
