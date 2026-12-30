@@ -1,6 +1,5 @@
 {
     "name": "hypejunction/hypetheme",
-    "version": "3.0.0",
     "type": "elgg-plugin",
     "description": "Theme editor",
     "homepage": "http://hypejunction.com",
@@ -20,6 +19,7 @@
         "installer-name": "hypeTheme"
     },
     "require": {
+        "elgg/elgg": "^3.0",
         "composer/installers": "~1.0"
     },
     "autoload": {
